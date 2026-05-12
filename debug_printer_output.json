@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Width":  850,
+        "Name":  "Letter",
+        "Height":  1100,
+        "Kind":  1
+    },
+    {
+        "Width":  827,
+        "Name":  "A4",
+        "Height":  1169,
+        "Kind":  9
+    },
+    {
+        "Width":  400,
+        "Name":  "102 x 152 mm (4 x 6 in)",
+        "Height":  600,
+        "Kind":  0
+    },
+    {
+        "Width":  350,
+        "Name":  "89 x 127 mm (3.5 x 5 in)",
+        "Height":  500,
+        "Kind":  0
+    },
+    {
+        "Width":  393,
+        "Name":  "Postcard 100 x 148 mm",
+        "Height":  583,
+        "Kind":  0
+    }
+]

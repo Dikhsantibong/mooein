@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #B8FB3C;
+  --foreground: #03045e;
+  --electric: #B8FB3C;
+  --lemonade: #03045e;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Outfit', sans-serif;
+  @apply antialiased overflow-hidden;
+}
+
+@utility glass {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 shadow-xl;
+}
+
+@utility glass-hover {
+  @apply hover:bg-white/10 transition-all duration-300;
+}
+
+@utility text-shadow-neon {
+  text-shadow: 0 0 10px rgba(184, 251, 60, 0.5), 0 0 20px rgba(3, 4, 94, 0.5);
+}
+
+@utility font-playful {
+  font-family: 'Fredoka', sans-serif;
+}
+
+@utility font-heading {
+  font-family: 'Luckiest Guy', cursive;
+}
+
+@utility animate-line-flow {
+  background: linear-gradient(to bottom, transparent, #B8FB3C, transparent);
+  background-size: 100% 200%;
+  animation: line-flow 3s linear infinite;
+}
+
+@keyframes line-flow {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 0% 200%; }
+}
+
+@utility animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 8s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@utility animate-shimmer {
+  animation: shimmer 2s linear infinite;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@utility animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
